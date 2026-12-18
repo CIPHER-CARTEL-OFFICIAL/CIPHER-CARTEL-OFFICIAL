@@ -23,15 +23,24 @@ BUILDING   : Useful tools and clear writeups from our CTFs
 FOUNDED    : 24 May 2026
 ```
 
-## 🧰 What we'll share here
+## 🧰 What you'll find here
 
-This GitHub is where we’ll publish things we create and learn while taking on CTFs:
+| 🧰 CTF tools | 📝 Challenge writeups | 📚 Learning notes |
+| --- | --- | --- |
+| Scripts and helpers we create for CTF workflows. | Selected writeups covering our approach and what we learned. | Useful techniques and references from our practice. |
 
-- **CTF tools** — scripts, helpers, and small utilities built by our team to support challenge solving.
-- **Challenge writeups** — selected writeups from CTFs we participate in, explaining our approach and what we learned.
-- **Learning notes** — useful techniques and references we want to share with other learners.
+## 🔎 CTF areas
 
-We work across web, cryptography, forensics, reverse engineering, OSINT, and steganography. We’ll add repositories and writeups as we build and publish them.
+<p align="center">
+  <img src="https://img.shields.io/badge/WEB-263238?style=flat-square" alt="Web">
+  <img src="https://img.shields.io/badge/CRYPTO-8b1e26?style=flat-square" alt="Cryptography">
+  <img src="https://img.shields.io/badge/FORENSICS-30343b?style=flat-square" alt="Forensics">
+  <img src="https://img.shields.io/badge/REVERSE%20ENGINEERING-484f58?style=flat-square" alt="Reverse engineering">
+  <img src="https://img.shields.io/badge/OSINT-315a72?style=flat-square" alt="OSINT">
+  <img src="https://img.shields.io/badge/STEGANOGRAPHY-4a5b45?style=flat-square" alt="Steganography">
+</p>
+
+We work across these areas and will add tools and writeups as we build and publish them.
 
 ## 🌐 Connect with us
 
